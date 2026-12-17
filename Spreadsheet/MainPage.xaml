@@ -1,0 +1,15 @@
+﻿<ContentPage x:Class="Spreadsheet.MainPage"
+             xmlns:local="clr-namespace:Spreadsheet.ViewModel"
+             xmlns:spreadsheet="clr-namespace:Syncfusion.Maui.Spreadsheet;assembly=Syncfusion.Maui.Spreadsheet">
+    <ContentPage.BindingContext>
+        <local:GettingStartedViewModel/>
+    </ContentPage.BindingContext>
+
+    <ContentPage.Content>
+        <spreadsheet:SfSpreadsheet
+            x:Name="spreadsheet"
+            FrozenRows="{Binding FrozenRows}" 
+            FrozenColumns="{Binding FrozenColumns}"/>
+    </ContentPage.Content>
+
+</ContentPage>
