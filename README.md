@@ -1,4 +1,4 @@
-# getting-started-with-.net-maui-spreadsheet
+# Getting started with .NET MAUI Spreadsheet Editor
 
 This example describes how to get started with the Syncfusion .NET MAUI Spreadsheet (SfSpreadsheet) control in a .NET MAUI platform.
 
